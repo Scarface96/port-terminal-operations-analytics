@@ -16,7 +16,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import pandas as pd  # noqa: E402
 
-from . import analysis, db  # noqa: E402
+from . import analysis, dashboard, db  # noqa: E402
 from .generate_data import YARD_CAPACITY_TEU  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -222,6 +222,7 @@ def run(data_dir: Path, out_dir: Path) -> dict:
     pd.DataFrame({"teu_in_yard": base, "teu_in_yard_rail_scenario": scen}).to_csv(
         out_dir / "daily_yard_inventory.csv", index_label="date")
     (out_dir / "findings.json").write_text(json.dumps(findings, indent=2))
+    dashboard.build(out_dir, out_dir.parent / "docs")
     return findings
 
 

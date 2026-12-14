@@ -4,6 +4,12 @@
 
 A year of operations at a four-berth container terminal: vessel calls, crane productivity, berth occupancy, waiting time at anchor and how long import containers sit in the yard.
 
+## Dashboard
+
+[![Port terminal operations dashboard](docs/dashboard.svg)](docs/dashboard.svg)
+
+**[Open the interactive dashboard](https://scarface96.github.io/port-terminal-operations-analytics/)** for hover tooltips and the data behind every chart. Both versions are built from `reports/` by `src/port_ops/dashboard.py` as plain SVG and HTML, with no charting library, so they open in any browser with nothing to install.
+
 ## Business question
 
 The terminal's operations manager wants to know:
@@ -68,10 +74,11 @@ pip install -e .
 
 python -m port_ops.generate_data   # rebuild data/ (optional, it is committed)
 python -m port_ops.pipeline        # writes reports/ and prints the findings
-pytest -q                          # 11 tests
+python -m port_ops.dashboard       # rebuilds docs/ from reports/ (the pipeline also does this)
+pytest -q                          # 14 tests
 ```
 
-Open `reports/report.html` in a browser for the full report.
+Open `docs/index.html` in a browser for the dashboard, or `reports/report.html` for the full report.
 
 ## Project structure
 
@@ -83,10 +90,13 @@ src/port_ops/
   db.py                loads the CSVs into SQLite and runs the SQL files
   analysis.py          weekly queue, yard inventory and the rail scenario
   pipeline.py          runs everything and writes the report
-tests/                 pytest tests for the simulation, analysis and SQL
+  dashboard.py         builds the one-page dashboard in docs/
+  svgkit.py            small SVG chart kit used by the dashboard
+tests/                 pytest tests for the simulation, analysis, SQL and dashboard
 reports/               findings.json, CSV tables, charts and report.html
+docs/                  dashboard.svg and the interactive index.html
 ```
 
 ## Tools
 
-Python (pandas, NumPy, Matplotlib), SQL (SQLite with CTEs and window functions), pytest, GitHub Actions.
+Python (pandas, NumPy, Matplotlib, hand-built SVG dashboard), SQL (SQLite with CTEs and window functions), pytest, GitHub Actions.
