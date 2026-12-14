@@ -1,0 +1,46 @@
+{
+  "vessel_calls": 1108,
+  "moves": 1585414,
+  "avg_berth_occupancy": 0.6941,
+  "wait_by_occupancy_band": [
+    {
+      "band": "Under 60%",
+      "weeks": 14,
+      "avg_hours_to_berth": 2.45
+    },
+    {
+      "band": "60 to 70%",
+      "weeks": 10,
+      "avg_hours_to_berth": 5.13
+    },
+    {
+      "band": "70 to 80%",
+      "weeks": 13,
+      "avg_hours_to_berth": 7.08
+    },
+    {
+      "band": "80% and over",
+      "weeks": 14,
+      "avg_hours_to_berth": 15.44
+    }
+  ],
+  "total_vessel_hours_to_berth": 10368.0,
+  "share_boxes_over_free_days": 0.5745,
+  "rail_share_boxes": 0.2204,
+  "rail_share_yard_teu_days": 0.3377,
+  "customs_hold_share_boxes": 0.0732,
+  "customs_hold_share_yard_teu_days": 0.1535,
+  "days_yard_over_85pct": 7,
+  "days_yard_over_85pct_rail_scenario": 1,
+  "peak_yard_utilisation": 0.9902,
+  "peak_yard_utilisation_rail_scenario": 0.8714,
+  "headlines": [
+    "The terminal handled 1,108 vessel calls and 1,585,414 crane moves. Berths were 69% occupied on average, peaking at 80% in November.",
+    "Waiting time is not linear. In weeks under 60% occupancy vessels waited 2.4 hours from arrival to berth; in weeks at 80% and over they waited 15.4 hours, 6.3 times as long. Those 14 busy weeks hold 35% of calls.",
+    "Neo-Panamax vessels waited 13.4 hours on average against 8.9 hours for smaller ships, because only berths B1 and B2 can take them.",
+    "Crane productivity fell to 20.0 moves per crane-hour in June to August, against 22.2 in the rest of the year, as winter wind stopped the cranes.",
+    "Line D arrived within 24 hours of its ETA on 59% of calls, against 94% for Line B.",
+    "57% of import boxes stayed beyond the 3 free storage days. Rail boxes are 22% of imports but use 34% of yard space; customs holds are 7% of boxes and use 15%.",
+    "The import yard was above 85% full on 7 days, peaking at 99% on 31 December. If rail boxes left as fast as truck boxes, that would drop to 1 day and a peak of 87%."
+  ]
+}

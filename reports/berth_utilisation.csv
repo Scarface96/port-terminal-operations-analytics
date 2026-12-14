@@ -1,0 +1,5 @@
+berth_id,max_vessel_class,vessel_calls,occupancy,moves
+B1,Neo-Panamax,282,0.7254,474518
+B2,Neo-Panamax,275,0.7197,466559
+B3,Post-Panamax,276,0.6924,380604
+B4,Panamax,275,0.64,263733

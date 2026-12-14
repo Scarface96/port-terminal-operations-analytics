@@ -1,0 +1,7 @@
+line,vessel_calls,on_time_within_24h,avg_hours_late
+Line D,192,0.5885,13.8
+Line F,187,0.7059,10.2
+Line C,183,0.8579,7.8
+Line E,196,0.9286,5.0
+Line A,156,0.9295,4.3
+Line B,194,0.9433,4.7

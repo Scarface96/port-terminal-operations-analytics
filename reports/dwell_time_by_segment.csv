@@ -1,0 +1,13 @@
+cargo_type,inland_mode,customs,containers,avg_dwell_days,share_over_free_days,share_over_7_days,share_of_yard_teu_days
+Dry,Truck,Not held,309073,3.45,0.4901,0.06,0.4842
+Dry,Rail,Not held,87366,6.54,0.8714,0.3449,0.2592
+Dry,Truck,Held,23133,8.62,0.9719,0.5966,0.0903
+Reefer,Truck,Not held,44515,2.38,0.2414,0.013,0.0482
+Dry,Rail,Held,6575,11.81,0.9965,0.8277,0.0351
+Reefer,Rail,Not held,12570,4.54,0.6799,0.1388,0.0258
+Hazardous,Truck,Not held,13388,3.09,0.4177,0.0388,0.0188
+Reefer,Truck,Held,3320,7.58,0.9364,0.4916,0.0113
+Hazardous,Rail,Not held,3842,5.88,0.822,0.2777,0.0102
+Hazardous,Truck,Held,2524,8.23,0.9643,0.5606,0.0093
+Reefer,Rail,Held,868,9.62,0.9908,0.6797,0.0039
+Hazardous,Rail,Held,747,10.8,0.9893,0.7497,0.0036

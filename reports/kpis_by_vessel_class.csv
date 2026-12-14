@@ -1,0 +1,6 @@
+vessel_class,vessel_calls,avg_moves,avg_cranes,moves_per_crane_hour,avg_hours_to_berth,avg_turnaround_hours,weather_delay_hours
+Feeder,227,454.0,2.0,18.5,7.7,22.9,217.0
+Feedermax,287,840.0,2.5,19.2,9.4,30.6,390.0
+Panamax,278,1481.0,3.5,21.0,8.3,31.7,402.0
+Post-Panamax,206,2297.0,4.5,22.4,10.3,36.1,303.0
+Neo-Panamax,110,3239.0,5.5,24.4,13.4,40.5,96.0
